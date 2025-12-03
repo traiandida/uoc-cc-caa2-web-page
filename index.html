@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UOC Cloud Computing - CAA2 Demo Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/logo.png" alt="UOC Logo" class="logo-img">
+                <div class="logo-text">
+                    <h1>Cloud Computing CAA2</h1>
+                    <p class="author">Por Traian Dida</p>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Acerca de</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#gallery">Galería</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Bienvenido a la Demostración de Cloud Computing</h2>
+                <p>Esta página genera carga representativa para pruebas de rendimiento en entornos cloud</p>
+                <button class="cta-button">Comenzar</button>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-image.png" alt="Cloud Computing" loading="lazy">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>Sobre el Proyecto</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <img src="images/cloud-icon1.png" alt="Escalabilidad">
+                        <h3>Escalabilidad</h3>
+                        <p>Los servicios en la nube permiten escalar recursos de manera dinámica según la demanda, garantizando un rendimiento óptimo en todo momento.</p>
+                    </div>
+                    <div class="about-card">
+                        <img src="images/cloud-icon2.png" alt="Alta Disponibilidad">
+                        <h3>Alta Disponibilidad</h3>
+                        <p>Infraestructura distribuida que garantiza la disponibilidad continua de servicios mediante redundancia y balanceo de carga.</p>
+                    </div>
+                    <div class="about-card">
+                        <img src="images/cloud-icon3.png" alt="Seguridad">
+                        <h3>Seguridad</h3>
+                        <p>Implementación de múltiples capas de seguridad para proteger datos y aplicaciones en entornos cloud.</p>
+                    </div>
+                    <div class="about-card">
+                        <img src="images/cloud-icon4.png" alt="Monitorización">
+                        <h3>Monitorización</h3>
+                        <p>Herramientas avanzadas para el seguimiento en tiempo real del rendimiento y uso de recursos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2>Servicios Cloud</h2>
+                <div class="services-content">
+                    <div class="service-item">
+                        <img src="images/service1.png" alt="IaaS">
+                        <h3>Infrastructure as a Service (IaaS)</h3>
+                        <p>Proporciona recursos de computación virtualizados a través de Internet. Los usuarios pueden aprovisionar y gestionar servidores virtuales, almacenamiento y redes según sus necesidades.</p>
+                        <ul>
+                            <li>Máquinas virtuales escalables</li>
+                            <li>Almacenamiento en bloque y objeto</li>
+                            <li>Redes virtuales configurables</li>
+                            <li>Balanceadores de carga</li>
+                        </ul>
+                    </div>
+                    <div class="service-item">
+                        <img src="images/service2.png" alt="PaaS">
+                        <h3>Platform as a Service (PaaS)</h3>
+                        <p>Ofrece un entorno completo de desarrollo y despliegue en la nube, permitiendo a los desarrolladores crear aplicaciones sin preocuparse por la infraestructura subyacente.</p>
+                        <ul>
+                            <li>Frameworks de desarrollo</li>
+                            <li>Bases de datos gestionadas</li>
+                            <li>Herramientas de CI/CD</li>
+                            <li>APIs y microservicios</li>
+                        </ul>
+                    </div>
+                    <div class="service-item">
+                        <img src="images/service3.png" alt="SaaS">
+                        <h3>Software as a Service (SaaS)</h3>
+                        <p>Aplicaciones de software completas disponibles a través de Internet. Los usuarios acceden al software mediante un navegador web sin necesidad de instalación local.</p>
+                        <ul>
+                            <li>Aplicaciones empresariales</li>
+                            <li>Herramientas de colaboración</li>
+                            <li>CRM y ERP en la nube</li>
+                            <li>Soluciones de productividad</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2>Galería de Infraestructura</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/gallery1.png" alt="Data Center" loading="lazy">
+                        <div class="overlay">
+                            <h4>Data Center</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery2.png" alt="Network Infrastructure" loading="lazy">
+                        <div class="overlay">
+                            <h4>Infraestructura de Red</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery3.png" alt="Server Racks" loading="lazy">
+                        <div class="overlay">
+                            <h4>Racks de Servidores</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery4.png" alt="Cloud Dashboard" loading="lazy">
+                        <div class="overlay">
+                            <h4>Panel de Control</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery5.png" alt="Monitoring Systems" loading="lazy">
+                        <div class="overlay">
+                            <h4>Sistemas de Monitoreo</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery6.png" alt="Security Infrastructure" loading="lazy">
+                        <div class="overlay">
+                            <h4>Infraestructura de Seguridad</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="99.9">0</h3>
+                        <p>% Uptime</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="1000">0</h3>
+                        <p>Servidores Activos</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="50">0</h3>
+                        <p>Regiones Globales</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="24">0</h3>
+                        <p>Soporte 24/7</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Contacto</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Información de Contacto</h3>
+                        <div class="info-item">
+                            <img src="images/email-icon.png" alt="Email">
+                            <p>cloudcomputing@uoc.edu</p>
+                        </div>
+                        <div class="info-item">
+                            <img src="images/phone-icon.png" alt="Teléfono">
+                            <p>+34 900 123 456</p>
+                        </div>
+                        <div class="info-item">
+                            <img src="images/location-icon.png" alt="Ubicación">
+                            <p>Barcelona, España</p>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <input type="text" placeholder="Nombre" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Mensaje" rows="5" required></textarea>
+                        <button type="submit">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>UOC Cloud Computing</h4>
+                    <p>Proyecto CAA2 - Demostración de carga para entornos cloud</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#about">Acerca de</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#gallery">Galería</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#">Documentación</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Tutoriales</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 UOC - Universitat Oberta de Catalunya. CAA2 Cloud Computing.</p>
+                <p class="author-credit">Desarrollado por Traian Dida</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
